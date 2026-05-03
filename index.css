@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    direction: rtl;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.piano {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 200px;
+    width: 600px;
+    background-color: #8B4513;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.key {
+    position: relative;
+    border: 1px solid #333;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.1s ease;
+    cursor: pointer;
+    user-select: none;
+}
+
+.key.white {
+    width: 60px;
+    height: 180px;
+    background-color: white;
+    margin: 0 2px;
+}
+
+.key.white:first-child {
+    margin-left: 0;
+}
+
+.key.white:last-child {
+    margin-right: 0;
+}
+
+.key.black {
+    width: 35px;
+    height: 110px;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+}
+
+.key.black:nth-child(1) { left: 45px; }
+.key.black:nth-child(2) { left: 115px; }
+.key.black:nth-child(3) { left: 245px; }
+.key.black:nth-child(4) { left: 315px; }
+.key.black:nth-child(5) { left: 385px; }
+
+.key:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.key.white:active {
+    background-color: #f0f0f0;
+}
+
+.key.black:active {
+    background-color: #333;
+}
